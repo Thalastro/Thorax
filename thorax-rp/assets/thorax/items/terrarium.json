@@ -491,19 +491,6 @@
             }
           },
           {
-            "when": "gilded_mantis",
-            "model": {
-              "type": "minecraft:model",
-              "model": "thorax:block/terrarium/bug/gilded_mantis",
-              "transformation": {
-                "translation": [0,0.15,0],
-                "left_rotation": [0,0,0,1],
-                "right_rotation": [0,0,0,1],
-                "scale": [1,1,1]
-              }
-            }
-          },
-          {
             "when": "green_darner",
             "model": {
               "type": "minecraft:composite",

@@ -41,31 +41,10 @@
           }
         ],
         {
-          "translate": "block.thorax.terrarium.description.1",
-          "with": [
-            {
-              "translate": "block.thorax.terrarium.description.2",
-              "color": "#3196d4",
-              "italic": false
-            }
-          ],
+          "translate": "block.thorax.terrarium.description",
           "color": "gray",
           "italic": false
-        },
-        [
-          {
-            "translate": "block.thorax.terrarium.description.3",
-            "with": [
-              {
-                "translate": "block.thorax.terrarium.description.4",
-                "color": "#2ad721",
-                "italic": false
-              }
-            ],
-            "color": "gray",
-            "italic": false
-          }
-        ]
+        }
       ],
       "minecraft:custom_data": {
         "thorax": {

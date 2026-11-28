@@ -1,6 +1,6 @@
 {
     "ui.thorax.title": "Thorax",
-    "ui.thorax.version": "V1.0.2",
+    "ui.thorax.version": "V1.0.4",
     "ui.thorax.update": "\"Field Trip\"",
 
     "ui.thorax.menu": "Menu",
@@ -40,18 +40,14 @@
     "item.thorax.scrapbook.description": "Tracks insects you have caught.",
 
     "item.thorax.pollen": "Pollen",
-    "item.thorax.pollen.description.1": "Boosts %s spawn rate.",
-    "item.thorax.pollen.description.2": "insect",
+    "item.thorax.pollen.description": "Boosts insect spawning",
 
     "item.thorax.dusk_pollen": "Dusk Pollen",
-    "item.thorax.dusk_pollen.description.1": "%s bugs spawn at day.",
-    "item.thorax.dusk_pollen.description.2": "%s bugs spawn at night.",
-    "item.thorax.dusk_pollen.description.3": "Nocturnal",
-    "item.thorax.dusk_pollen.description.4": "Diurnal",
+    "item.thorax.dusk_pollen.description.1": "Night bugs spawn at day,",
+    "item.thorax.dusk_pollen.description.2": "day bugs spawn at night",
 
     "item.thorax.fragrant_pollen": "Fragrant Pollen",
-    "item.thorax.fragrant_pollen.description.1": "%s spawn more.",
-    "item.thorax.fragrant_pollen.description.2": "Rare insects",
+    "item.thorax.fragrant_pollen.description": "Rare insects spawn more",
 
     "subtitles.thorax.pollen.apply": "Pollen applied",
 
@@ -74,10 +70,7 @@
     "block.thorax.pale_oak_terrarium": "Pale Oak Terrarium",
     "block.thorax.crimson_terrarium": "Crimson Terrarium",
     "block.thorax.warped_terrarium": "Warped Terrarium",
-    "block.thorax.terrarium.description.1": "%s insects and feed",
-    "block.thorax.terrarium.description.2": "Display",
-    "block.thorax.terrarium.description.3": "them based on their %s.",
-    "block.thorax.terrarium.description.4": "diet",
+    "block.thorax.terrarium.description": "Display and feed insects",
     "subtitles.thorax.terrarium.insert_bug": "Bug placed",
     "subtitles.thorax.terrarium.remove_bug": "Bug removed",
     "subtitles.thorax.terrarium.set_decor": "Terrarium decorated",
