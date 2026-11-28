@@ -26,8 +26,12 @@
     "contributor.thorax.fracturedflux.description": "Artist",
     "contributor.toasteddragon": "ToastedDragon",
     "contributor.thorax.toasteddragon.description": "Artist",
+    "contributor.pan_womsacz": "Pan_Womsacz",
+    "contributor.thorax.pan_womsacz.description": "Polish Translation",
+
     "ui.thorax.credits": "Credits",
-    "ui.thorax.credits_text": "Thank you to everyone that contributed to %s, It wouldn't have been possible without you! ",
+    "ui.thorax.credits_text": "Thank you to everyone that contributed to %s, it wouldn't be possible without you! ",
+    "ui.thorax.links": "Project Links",
     
     "item.thorax.bug_net": "Bug Net",
     "subtitles.thorax.bug_net.charge": "Bug Net charges",
@@ -36,16 +40,14 @@
     "item.thorax.scrapbook.description": "Tracks insects you have caught.",
 
     "item.thorax.pollen": "Pollen",
-    "item.thorax.pollen.description.1": "Boosts %s spawn rate.",
-    "item.thorax.pollen.description.2": "insect",
+    "item.thorax.pollen.description": "Boosts insect spawning",
 
     "item.thorax.dusk_pollen": "Dusk Pollen",
-    "item.thorax.dusk_pollen.description.1": "Nocturnal bugs spawn at day.",
-    "item.thorax.dusk_pollen.description.2": "Diurnal bugs spawn at night.",
+    "item.thorax.dusk_pollen.description.1": "Night bugs spawn at day,",
+    "item.thorax.dusk_pollen.description.2": "day bugs spawn at night",
 
     "item.thorax.fragrant_pollen": "Fragrant Pollen",
-    "item.thorax.fragrant_pollen.description.1": "%s spawn more.",
-    "item.thorax.fragrant_pollen.description.2": "Rare insects",
+    "item.thorax.fragrant_pollen.description": "Rare insects spawn more",
 
     "subtitles.thorax.pollen.apply": "Pollen applied",
 
@@ -68,10 +70,7 @@
     "block.thorax.pale_oak_terrarium": "Pale Oak Terrarium",
     "block.thorax.crimson_terrarium": "Crimson Terrarium",
     "block.thorax.warped_terrarium": "Warped Terrarium",
-    "block.thorax.terrarium.description.1": "%s insects and feed",
-    "block.thorax.terrarium.description.2": "Display",
-    "block.thorax.terrarium.description.3": "them based on their %s.",
-    "block.thorax.terrarium.description.4": "diet",
+    "block.thorax.terrarium.description": "Display and feed insects",
     "subtitles.thorax.terrarium.insert_bug": "Bug placed",
     "subtitles.thorax.terrarium.remove_bug": "Bug removed",
     "subtitles.thorax.terrarium.set_decor": "Terrarium decorated",

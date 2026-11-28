@@ -20,16 +20,9 @@
             "minecraft:lore": [
               [
                 {
-                  "translate": "item.thorax.fragrant_pollen.description.1",
+                  "translate": "item.thorax.fragrant_pollen.description",
                   "color": "gray",
-                  "italic": false,
-                  "with": [
-                    {
-                      "translate": "item.thorax.fragrant_pollen.description.2",
-                      "color": "#ff75ed",
-                      "italic": false
-                    }
-                  ]
+                  "italic": false
                 }
               ]
             ],

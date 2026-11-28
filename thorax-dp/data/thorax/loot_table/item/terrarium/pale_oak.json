@@ -20,21 +20,12 @@
               "fallback": "Pale Oak Terrarium"
             },
             "minecraft:lore": [
-              [
-                {
-                  "translate": "block.thorax.terrarium.description.1",
-                  "color": "gray",
-                  "italic": false
-                }
-              ],
-              [
-                {
-                  "translate": "block.thorax.terrarium.description.2",
-                  "color": "gray",
-                  "italic": false
-                }
-              ]
-            ],
+              {
+                "translate": "block.thorax.terrarium.description",
+                "color": "gray",
+                "italic": false
+              }
+          ],
             "minecraft:custom_data": {
               "thorax": {
                 "id": "terrarium",

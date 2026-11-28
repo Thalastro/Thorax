@@ -1,0 +1,253 @@
+{
+  "type": "unjank:group",
+  "items": [
+    {
+      "type": "unjank:loot",
+      "loot": "thorax:item/bug_net"
+    },
+    {
+      "type": "unjank:loot",
+      "loot": "thorax:item/terrarium/oak"
+    },
+    {
+      "type": "unjank:loot",
+      "loot": "thorax:item/terrarium/spruce"
+    },
+    {
+      "type": "unjank:loot",
+      "loot": "thorax:item/terrarium/birch"
+    },
+    {
+      "type": "unjank:loot",
+      "loot": "thorax:item/terrarium/jungle"
+    },
+    {
+      "type": "unjank:loot",
+      "loot": "thorax:item/terrarium/acacia"
+    },
+    {
+      "type": "unjank:loot",
+      "loot": "thorax:item/terrarium/dark_oak"
+    },
+    {
+      "type": "unjank:loot",
+      "loot": "thorax:item/terrarium/mangrove"
+    },
+    {
+      "type": "unjank:loot",
+      "loot": "thorax:item/terrarium/cherry"
+    },
+    {
+      "type": "unjank:loot",
+      "loot": "thorax:item/terrarium/pale_oak"
+    },
+    {
+      "type": "unjank:loot",
+      "loot": "thorax:item/terrarium/poplar"
+    },
+    {
+      "type": "unjank:loot",
+      "loot": "thorax:item/terrarium/bamboo"
+    },
+    {
+      "type": "unjank:loot",
+      "loot": "thorax:item/terrarium/crimson"
+    },
+    {
+      "type": "unjank:loot",
+      "loot": "thorax:item/terrarium/warped"
+    },
+    {
+      "type": "unjank:loot",
+      "loot": "thorax:item/bug_guts"
+    },
+    {
+      "type": "unjank:loot",
+      "loot": "thorax:item/chitin"
+    },
+    {
+      "type": "unjank:loot",
+      "loot": "thorax:item/pollen"
+    },
+    {
+      "type": "unjank:loot",
+      "loot": "thorax:item/dusk_pollen"
+    },
+    {
+      "type": "unjank:loot",
+      "loot": "thorax:item/fragrant_pollen"
+    },
+    {
+      "type": "unjank:loot",
+      "loot": "thorax:item/bubble_wand"
+    },
+    {
+      "type": "unjank:loot",
+      "loot": "thorax:item/bug/cabbage_butterfly"
+    },
+    {
+      "type": "unjank:loot",
+      "loot": "thorax:item/bug/agrias_butterfly"
+    },
+    {
+      "type": "unjank:loot",
+      "loot": "thorax:item/bug/monarch_butterfly"
+    },
+    {
+      "type": "unjank:loot",
+      "loot": "thorax:item/bug/blazing_daggerwing"
+    },
+    {
+      "type": "unjank:loot",
+      "loot": "thorax:item/bug/arctic_apollo"
+    },
+    {
+      "type": "unjank:loot",
+      "loot": "thorax:item/bug/miller_moth"
+    },
+    {
+      "type": "unjank:loot",
+      "loot": "thorax:item/bug/hawk_moth"
+    },
+    {
+      "type": "unjank:loot",
+      "loot": "thorax:item/bug/luna_moth"
+    },
+    {
+      "type": "unjank:loot",
+      "loot": "thorax:item/bug/rosy_maple_moth"
+    },
+    {
+      "type": "unjank:loot",
+      "loot": "thorax:item/bug/caccophomoth"
+    },
+    {
+      "type": "unjank:loot",
+      "loot": "thorax:item/bug/praying_mantis"
+    },
+    {
+      "type": "unjank:loot",
+      "loot": "thorax:item/bug/orchid_mantis"
+    },
+    {
+      "type": "unjank:loot",
+      "loot": "thorax:item/bug/ladybug"
+    },
+    {
+      "type": "unjank:loot",
+      "loot": "thorax:item/bug/walking_stick"
+    },
+    {
+      "type": "unjank:loot",
+      "loot": "thorax:item/bug/walking_leaf"
+    },
+    {
+      "type": "unjank:loot",
+      "loot": "thorax:item/bug/pond_skater"
+    },
+    {
+      "type": "unjank:loot",
+      "loot": "thorax:item/bug/sea_strider"
+    },
+    {
+      "type": "unjank:loot",
+      "loot": "thorax:item/bug/green_darner"
+    },
+    {
+      "type": "unjank:loot",
+      "loot": "thorax:item/bug/azure_damselfly"
+    },
+    {
+      "type": "unjank:loot",
+      "loot": "thorax:item/bug/crystal_dasher"
+    },
+    {
+      "type": "unjank:loot",
+      "loot": "thorax:item/bug/bark_scorpion"
+    },
+    {
+      "type": "unjank:loot",
+      "loot": "thorax:item/bug/cathode_scorpion"
+    },
+    {
+      "type": "unjank:loot",
+      "loot": "thorax:item/bug/red_maiden"
+    },
+    {
+      "type": "unjank:loot",
+      "loot": "thorax:item/dishes/diced_bug_guts"
+    },
+    {
+      "type": "unjank:loot",
+      "loot": "thorax:item/dishes/powdered_chitin"
+    },
+    {
+      "type": "unjank:loot",
+      "loot": "thorax:item/dishes/pollen_puffs"
+    },
+    {
+      "type": "unjank:loot",
+      "loot": "thorax:item/dishes/dusk_pollen_puffs"
+    },
+    {
+      "type": "unjank:loot",
+      "loot": "thorax:item/dishes/fragrant_pollen_puffs"
+    },
+    {
+      "type": "unjank:loot",
+      "loot": "thorax:item/dishes/crunchdog"
+    },
+    {
+      "type": "unjank:loot",
+      "loot": "thorax:item/dishes/gutloaf"
+    },
+    {
+      "type": "unjank:loot",
+      "loot": "thorax:item/dishes/glazed_gutloaf"
+    },
+    {
+      "type": "unjank:loot",
+      "loot": "thorax:item/dishes/gummy_snake"
+    },
+    {
+      "type": "unjank:loot",
+      "loot": "thorax:item/dishes/earth_and_worms"
+    },
+    {
+      "type": "unjank:loot",
+      "loot": "thorax:item/dishes/electro_gland"
+    },
+    {
+      "type": "unjank:loot",
+      "loot": "thorax:item/dishes/electro_wine"
+    },
+    {
+      "type": "unjank:loot",
+      "loot": "thorax:item/dishes/garden_parfait/cabbage"
+    },
+    {
+      "type": "unjank:loot",
+      "loot": "thorax:item/dishes/garden_parfait/agrias"
+    },
+    {
+      "type": "unjank:loot",
+      "loot": "thorax:item/dishes/garden_parfait/monarch"
+    },
+    {
+      "type": "unjank:loot",
+      "loot": "thorax:item/dishes/garden_parfait/blazing"
+    },
+    {
+      "type": "unjank:loot",
+      "loot": "thorax:item/dishes/garden_parfait/arctic"
+    },
+    {
+      "type": "unjank:loot",
+      "loot": "thorax:item/dishes/bug_milk_bottle"
+    },
+    {
+      "type": "unjank:loot",
+      "loot": "thorax:item/dishes/bug_milk"
+    }
+  ]
+}

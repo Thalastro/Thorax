@@ -22,28 +22,14 @@
                 {
                   "translate": "item.thorax.dusk_pollen.description.1",
                   "color": "gray",
-                  "italic": false,
-                  "with": [
-                    {
-                      "translate": "item.thorax.dusk_pollen.description.3",
-                      "color": "#61329b",
-                      "italic": false
-                    }
-                  ]
+                  "italic": false
                 }
               ],
               [
                 {
                   "translate": "item.thorax.dusk_pollen.description.2",
                   "color": "gray",
-                  "italic": false,
-                  "with": [
-                    {
-                      "translate": "item.thorax.dusk_pollen.description.4",
-                      "color": "#f76f2b",
-                      "italic": false
-                    }
-                  ]
+                  "italic": false
                 }
               ]
             ],
