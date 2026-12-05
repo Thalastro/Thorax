@@ -100,14 +100,6 @@ execute if score $mixing_bowl_item_count cnk.dummy matches 4 \
         run return run data modify entity @s item.components."minecraft:custom_data".cnk.mix_callback set value "thorax:addon/cnk/mixing_bowl/recipes/garden_parfait/monarch"
 
 execute if score $mixing_bowl_item_count cnk.dummy matches 4 \
-        if data storage cnk:temp mixing_bowl.Items[{components:{"minecraft:custom_data":{thorax:{id:"blazing_daggerwing"}}}}] \
-        if data storage cnk:temp mixing_bowl.Items[{components:{"minecraft:custom_data":{cnk:{ingredient:{type:"ice_cream"}}}}}] \
-        if data storage cnk:temp mixing_bowl.Items[{id:"minecraft:sweet_berries"}] \
-        if function thorax:addon/cnk/mixing_bowl/generic/puff_count if score $puff_count cnk.dummy matches 1 \
-        if function cnk:mixing_bowl/mix/lock \
-        run return run data modify entity @s item.components."minecraft:custom_data".cnk.mix_callback set value "thorax:addon/cnk/mixing_bowl/recipes/garden_parfait/blazing"
-
-execute if score $mixing_bowl_item_count cnk.dummy matches 4 \
         if data storage cnk:temp mixing_bowl.Items[{components:{"minecraft:custom_data":{thorax:{id:"arctic_apollo"}}}}] \
         if data storage cnk:temp mixing_bowl.Items[{components:{"minecraft:custom_data":{cnk:{ingredient:{type:"ice_cream"}}}}}] \
         if data storage cnk:temp mixing_bowl.Items[{id:"minecraft:sweet_berries"}] \

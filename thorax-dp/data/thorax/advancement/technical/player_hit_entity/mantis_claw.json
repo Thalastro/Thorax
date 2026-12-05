@@ -1,0 +1,29 @@
+{
+    "criteria": {
+        "thorax:attack": {
+            "trigger": "minecraft:player_hurt_entity",
+            "conditions": {
+                "player": {
+                    "type": "entity_properties",
+                    "entity": "this",
+                    "predicate": {
+                        "equipment": {
+                            "mainhand": {
+                                "predicates": {
+                                    "custom_data": {
+                                        "thorax": {
+                                            "id": "mantis_claw"
+                                        }
+                                    }
+                                }
+                            }
+                        }
+                    }
+                }
+            }
+        }
+    },
+    "rewards": {
+        "function": "thorax:item/mantis_claw/attack"
+    }
+}

@@ -38,12 +38,12 @@
         [
           {
             "translate": "ui.thorax.version",
-            "color": "white",
+            "color": "gray",
             "font": "thorax:5"
           },
           {
             "text": " - ",
-            "color": "white",
+            "color": "gray",
             "font": "thorax:5"
           },
           {
@@ -55,7 +55,7 @@
         "\n",
         {
           "translate": "book.byAuthor",
-          "color": "white",
+          "color": "gray",
           "font": "thorax:5",
           "with": [
             [

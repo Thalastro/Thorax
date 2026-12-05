@@ -95,10 +95,6 @@
     },
     {
       "type": "unjank:loot",
-      "loot": "thorax:item/bug/blazing_daggerwing"
-    },
-    {
-      "type": "unjank:loot",
       "loot": "thorax:item/bug/arctic_apollo"
     },
     {
@@ -156,10 +152,6 @@
     {
       "type": "unjank:loot",
       "loot": "thorax:item/bug/azure_damselfly"
-    },
-    {
-      "type": "unjank:loot",
-      "loot": "thorax:item/bug/crystal_dasher"
     },
     {
       "type": "unjank:loot",
@@ -232,10 +224,6 @@
     {
       "type": "unjank:loot",
       "loot": "thorax:item/dishes/garden_parfait/monarch"
-    },
-    {
-      "type": "unjank:loot",
-      "loot": "thorax:item/dishes/garden_parfait/blazing"
     },
     {
       "type": "unjank:loot",

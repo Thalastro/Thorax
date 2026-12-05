@@ -1,0 +1,21 @@
+{
+    "criteria": {
+        "thorax:eat_bubble_gum": {
+            "trigger": "minecraft:consume_item",
+            "conditions": {
+                "item": {
+                    "predicates": {
+                        "minecraft:custom_data": {
+                            "thorax": {
+                                "id": "bubble_gum"
+                            }
+                        }
+                    }
+                }
+            }
+        }
+    },
+    "rewards": {
+        "function": "thorax:item/bubble_gum/consume"
+    }
+}

@@ -15,7 +15,7 @@
           "components": {
             "minecraft:item_name": {
               "translate": "item.thorax.bubble_gum",
-              "fallback": "bubble_gum"
+              "fallback": "Bubble Gum"
             },
             "minecraft:custom_data": {
               "thorax": {
@@ -31,8 +31,13 @@
             "minecraft:item_model": "thorax:bubble_gum",
             "minecraft:rarity": "common",
             "!minecraft:food": {},
+            "use_effects": {
+              "can_sprint": true,
+              "speed_multiplier": 0.7
+            },
             "minecraft:consumable": {
               "consume_seconds": 2.4,
+              "has_consume_particles": false,
               "sound": {
                 "sound_id": "thorax:item.bubble_gum.eat",
                 "range": 1

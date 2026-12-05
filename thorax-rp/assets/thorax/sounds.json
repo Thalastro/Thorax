@@ -1,5 +1,13 @@
 {
     "empty": {},
+    "item.mantis_claw.hit": {
+        "sounds": [
+            "thorax:item/mantis_claw/hit1",
+            "thorax:item/mantis_claw/hit2",
+            "thorax:item/mantis_claw/hit3"
+        ],
+        "subtitle": "subtitles.thorax.mantis_claw.hit"
+    },
     "item.bug_net.charge": {
         "sounds": [
             "minecraft:random/orb"
@@ -19,6 +27,26 @@
             "minecraft:item/bonemeal/bonemeal1"
         ],
         "subtitle": "subtitles.thorax.pollen.apply"
+    },
+    "item.bubble_gum.eat": {
+        "sounds": [
+            {
+                "name": "minecraft:mob/slime/big1"
+            },
+            {
+                "name": "minecraft:mob/slime/big2"
+            },
+            {
+                "name": "minecraft:mob/slime/big3"
+            },
+            {
+                "name": "minecraft:mob/slime/big4"
+            },
+            {
+                "name": "minecraft:mob/slime/big5"
+            }
+        ],
+        "subtitle": "subtitles.thorax.bubble_gum.eat"
     },
     "item.chitin.eat": {
         "sounds": [

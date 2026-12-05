@@ -52,27 +52,6 @@
                 "components": {
                     "rarity": "common"
                 }
-            },
-            {
-                "type": "minecraft:set_lore",
-                "mode": "append",
-                "lore": [
-                    "",
-                    [
-                        {
-                            "translate": "rarity.thorax.common.symbol",
-                            "color": "white",
-                            "font": "thorax:rarity",
-                            "italic": false
-                        },
-                        {
-                            "translate": "rarity.thorax.common.name",
-                            "color": "white",
-                            "font": "minecraft:default",
-                            "italic": false
-                        }
-                    ]
-                ]
             }
         ]
     },
@@ -95,27 +74,6 @@
                 "components": {
                     "rarity": "uncommon"
                 }
-            },
-            {
-                "type": "minecraft:set_lore",
-                "mode": "append",
-                "lore": [
-                    "",
-                    [
-                        {
-                            "translate": "rarity.thorax.uncommon.symbol",
-                            "color": "white",
-                            "font": "thorax:rarity",
-                            "italic": false
-                        },
-                        {
-                            "translate": "rarity.thorax.uncommon.name",
-                            "color": "yellow",
-                            "font": "minecraft:default",
-                            "italic": false
-                        }
-                    ]
-                ]
             }
         ]
     },
@@ -138,27 +96,6 @@
                 "components": {
                     "rarity": "rare"
                 }
-            },
-            {
-                "type": "minecraft:set_lore",
-                "mode": "append",
-                "lore": [
-                    "",
-                    [
-                        {
-                            "translate": "rarity.thorax.rare.symbol",
-                            "color": "white",
-                            "font": "thorax:rarity",
-                            "italic": false
-                        },
-                        {
-                            "translate": "rarity.thorax.rare.name",
-                            "color": "aqua",
-                            "font": "minecraft:default",
-                            "italic": false
-                        }
-                    ]
-                ]
             }
         ]
     },
@@ -181,27 +118,6 @@
                 "components": {
                     "rarity": "epic"
                 }
-            },
-            {
-                "type": "minecraft:set_lore",
-                "mode": "append",
-                "lore": [
-                    "",
-                    [
-                        {
-                            "translate": "rarity.thorax.epic.symbol",
-                            "color": "white",
-                            "font": "thorax:rarity",
-                            "italic": false
-                        },
-                        {
-                            "translate": "rarity.thorax.epic.name",
-                            "color": "light_purple",
-                            "font": "minecraft:default",
-                            "italic": false
-                        }
-                    ]
-                ]
             }
         ]
     },
@@ -222,6 +138,7 @@
         "type": "minecraft:set_lore",
         "mode": "append",
         "lore": [
+            " ",
             [
                 {
                     "translate": "virtue.thorax.harmony.symbol",
@@ -256,6 +173,7 @@
         "type": "minecraft:set_lore",
         "mode": "append",
         "lore": [
+            " ",
             [
                 {
                     "translate": "virtue.thorax.chaos.symbol",
@@ -290,6 +208,7 @@
         "type": "minecraft:set_lore",
         "mode": "append",
         "lore": [
+            " ",
             [
                 {
                     "translate": "virtue.thorax.memory.symbol",
@@ -324,6 +243,7 @@
         "type": "minecraft:set_lore",
         "mode": "append",
         "lore": [
+            " ",
             [
                 {
                     "translate": "virtue.thorax.ambition.symbol",
