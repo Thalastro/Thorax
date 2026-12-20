@@ -106,6 +106,13 @@
         ],
         "subtitle": "subtitles.thorax.bug.burn"
     },
+    "entity.bug.drown": {
+        "sounds": [
+            "minecraft:liquid/splash",
+            "minecraft:liquid/splash2"
+        ],
+        "subtitle": "subtitles.thorax.bug.drown"
+    },
     "entity.bug.red_maiden.ambient": {
         "sounds": [
             "thorax:entity/insect/red_maiden/ambient1",

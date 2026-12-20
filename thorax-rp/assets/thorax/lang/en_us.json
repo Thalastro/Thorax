@@ -1,6 +1,6 @@
 {
     "ui.thorax.title": "Thorax",
-    "ui.thorax.version": "V1.0.2",
+    "ui.thorax.version": "V1.0.4",
     "ui.thorax.update": "\"Field Trip\"",
 
     "ui.thorax.menu": "Menu",
@@ -36,8 +36,6 @@
     "item.thorax.bug_net": "Bug Net",
     "subtitles.thorax.bug_net.charge": "Bug Net charges",
     "subtitles.thorax.bug_net.swing": "Bug Net swings",
-    "item.thorax.scrapbook": "Skitter Scrapbook",
-    "item.thorax.scrapbook.description": "Tracks insects you have caught.",
 
     "item.thorax.pollen": "Pollen",
     "item.thorax.pollen.description.1": "Boosts %s spawn rate.",
