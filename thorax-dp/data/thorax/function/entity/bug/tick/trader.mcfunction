@@ -1,5 +1,5 @@
 item replace entity @s armor.head from entity @s armor.chest
-execute if entity @s[tag=!thorax.entity.reinforced] if block ~ ~ ~ water run function thorax:entity/bug/behavior/kill/drown
+execute if entity @s[tag=!thorax.entity.reinforced] if block ~ ~ ~ #thorax:water run function thorax:entity/bug/behavior/kill/drown
 item modify entity @s[predicate=thorax:entity_properties/walking] armor.head {"type":"minecraft:set_custom_model_data","flags":{"mode":"replace_section","offset":0,"values":[true]}}
 effect clear @s minecraft:glowing
 effect give @s invisibility infinite 0 true
