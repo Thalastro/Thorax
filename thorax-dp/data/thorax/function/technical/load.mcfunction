@@ -6,6 +6,7 @@ team add smithed.prevent_aggression
 
 scoreboard objectives add thorax.dummy dummy
 scoreboard objectives add thorax.entity dummy
+
 scoreboard objectives add thorax.insect_timer dummy
 scoreboard objectives add thorax.bubble_meter dummy
 scoreboard objectives add thorax.net_charge dummy
