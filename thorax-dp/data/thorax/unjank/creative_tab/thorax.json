@@ -1,0 +1,12 @@
+{
+  "title": "Thorax",
+  "icon": {
+    "id": "minecraft:poisonous_potato",
+    "components": {
+        "minecraft:item_model": "thorax:bug_net"
+    }
+  },
+  "items": [
+    "thorax:items"
+  ]
+}

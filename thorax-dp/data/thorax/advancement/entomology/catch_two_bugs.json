@@ -6,8 +6,8 @@
         }
     },
     "display": {
-        "title": {"translate": "advancement.thorax.catch_six_bugs.title"},
-        "description": [{"translate": "advancement.thorax.catch_six_bugs.description"},
+        "title": {"translate": "advancement.thorax.catch_two_bugs.title"},
+        "description": [{"translate": "advancement.thorax.catch_two_bugs.description"},
         "\n\n",
         {"text": "0 ", "color": "white", "font": "thorax:icon", "italic": false},
         {"translate": "ui.thorax.title", "color": "white", "font": "thorax:tooltip", "italic": false}
@@ -22,6 +22,6 @@
         "hidden": true
     },
     "rewards": {
-        "experience": 50
+        "experience": 25
     }
 }
