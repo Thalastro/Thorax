@@ -1,4 +1,4 @@
-summon minecraft:wandering_trader ~ ~ ~ {Team:smithed.prevent_aggression,Tags:["thorax.entity.bug","thorax.entity.bug.walking_leaf","smithed.entity"],DeathLootTable:"",\
+summon minecraft:wandering_trader ~ ~ ~ {Team:smithed.prevent_aggression,Tags:["thorax.entity.bug","thorax.entity.bug.walking_leaf","thorax.entity.effects","smithed.entity"],DeathLootTable:"",\
 attributes:[{base:1.0d,id:"minecraft:max_health"},{id:"minecraft:movement_speed",base:0.35d},{id:"minecraft:scale",base:0.125d}],Health:1.0f,DeathTime:19s,Offers:{Recipes:[]},\
 drop_chances:{mainhand:0.0f,offhand:0.0f,head:0.0f,chest:0.0f,legs:0.0f,feet:0.0f},CustomName:{translate:"item.thorax.walking_leaf"},CustomNameVisible:false,Silent:1b,\
 active_effects:[{id:"minecraft:invisibility",duration:-1,amplifier:0b,show_particles:0b}],Passengers:[\
