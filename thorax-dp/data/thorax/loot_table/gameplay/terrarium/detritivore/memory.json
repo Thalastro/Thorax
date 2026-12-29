@@ -1,0 +1,19 @@
+{
+    "pools": [
+        {
+            "rolls": 1,
+            "entries": [
+                {
+                    "type": "minecraft:item",
+                    "name": "bone_meal",
+                    "weight": 70
+                },
+                {
+                    "type": "minecraft:loot_table",
+                    "value": "thorax:item/bubble_gum",
+                    "weight": 30
+                }
+            ]
+        }
+    ]
+}

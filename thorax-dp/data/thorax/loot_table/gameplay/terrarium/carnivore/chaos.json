@@ -1,0 +1,19 @@
+{
+    "pools": [
+        {
+            "rolls": 1,
+            "entries": [
+                {
+                    "type": "minecraft:loot_table",
+                    "value": "thorax:item/bug_guts",
+                    "weight": 70
+                },
+                {
+                    "type": "minecraft:loot_table",
+                    "value": "thorax:item/bubble_gum",
+                    "weight": 30
+                }
+            ]
+        }
+    ]
+}

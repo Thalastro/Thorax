@@ -1,4 +1,3 @@
-$data modify entity @s item.components."minecraft:custom_model_data".strings[2] set value $(id)
 data modify entity @s item.components."minecraft:custom_data".thorax.stored_item set from storage thorax:temp root.item
 data modify entity @s item.components."minecraft:custom_data".thorax.stored_item.count set value 1
 

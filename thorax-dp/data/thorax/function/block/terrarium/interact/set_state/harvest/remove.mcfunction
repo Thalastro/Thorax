@@ -1,6 +1,7 @@
 execute if data entity @s item.components."minecraft:custom_data".thorax.stored_item.components."minecraft:custom_data".thorax.bug{diet:"herbivore"} run function thorax:block/terrarium/interact/set_state/harvest/herbivore
-execute if data entity @s item.components."minecraft:custom_data".thorax.stored_item.components."minecraft:custom_data".thorax.bug{diet:"carnivore"} run function thorax:block/terrarium/interact/set_state/harvest/carnivore/main
+execute if data entity @s item.components."minecraft:custom_data".thorax.stored_item.components."minecraft:custom_data".thorax.bug{diet:"carnivore"} run function thorax:block/terrarium/interact/set_state/harvest/carnivore
 execute if data entity @s item.components."minecraft:custom_data".thorax.stored_item.components."minecraft:custom_data".thorax.bug{diet:"pollinator"} run function thorax:block/terrarium/interact/set_state/harvest/pollinator
+execute if data entity @s item.components."minecraft:custom_data".thorax.stored_item.components."minecraft:custom_data".thorax.bug{diet:"detritivore"} run function thorax:block/terrarium/interact/set_state/harvest/detritivore
 
 scoreboard players set @s thorax.dummy 0
 tag @s remove thorax.block.terrarium.digested

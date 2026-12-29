@@ -1,0 +1,14 @@
+{
+    "values": [
+        "#minecraft:leaves",
+        "#minecraft:saplings",
+        "minecraft:wheat_seeds",
+        "minecraft:beetroot_seeds",
+        "minecraft:melon_seeds",
+        "minecraft:pumpkin_seeds",
+        "minecraft:bush",
+        "minecraft:firefly_bush",
+        "minecraft:red_shrub",
+        "minecraft:wheat"
+    ]
+}

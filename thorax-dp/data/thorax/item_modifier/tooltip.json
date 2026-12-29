@@ -218,7 +218,7 @@
                 },
                 {
                     "translate": "virtue.thorax.memory.name",
-                    "color": "#34ffe4",
+                    "color": "#69d7ff",
                     "font": "minecraft:default",
                     "italic": false
                 }
@@ -253,7 +253,7 @@
                 },
                 {
                     "translate": "virtue.thorax.ambition.name",
-                    "color": "#ff6135",
+                    "color": "#ff8d4c",
                     "font": "minecraft:default",
                     "italic": false
                 }

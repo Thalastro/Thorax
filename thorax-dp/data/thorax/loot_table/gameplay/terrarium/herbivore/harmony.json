@@ -5,15 +5,13 @@
             "entries": [
                 {
                     "type": "minecraft:item",
-                    "name": "minecraft:bone_meal",
-                    "modifier": {
-                        "type": "minecraft:set_count",
-                        "count": {
-                            "type": "uniform",
-                            "min": 1,
-                            "max": 2
-                        }
-                    }
+                    "name": "bone_meal",
+                    "weight": 70
+                },
+                {
+                    "type": "minecraft:loot_table",
+                    "value": "thorax:item/bubble_gum",
+                    "weight": 30
                 }
             ]
         }

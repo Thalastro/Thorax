@@ -1,7 +1,6 @@
-loot spawn ~ ~0.25 ~ loot {"pools": [{"rolls": 1,"entries": [{"type": "minecraft:item","name": "minecraft:poisonous_potato","modifier": [{"type": "minecraft:set_custom_data","tag": "{thorax:{to_be_replaced:1b}}"},{"type": "minecraft:set_components","components": {"minecraft:item_model": "thorax:empty"}}]}]}]}
+execute at @n[advancements={thorax:technical/player_interacted_with_entity/terrarium=true}] run loot spawn ~ ~ ~ loot {"pools": [{"rolls": 1,"entries": [{"type": "minecraft:item","name": "minecraft:poisonous_potato","modifier": [{"type": "minecraft:set_custom_data","tag": "{thorax:{to_be_replaced:1b}}"},{"type": "minecraft:set_components","components": {"minecraft:item_model": "thorax:empty"}}]}]}]}
 data modify entity @n[type=minecraft:item,nbt={Item:{components:{"minecraft:custom_data":{thorax:{to_be_replaced:1b}}}}}] Item set from entity @s item.components."minecraft:custom_data".thorax.stored_item
 
-data modify entity @s item.components."minecraft:custom_model_data".strings[2] set value empty
 data remove entity @s item.components."minecraft:custom_data".thorax.stored_item
 
 execute if entity @s[tag=thorax.block.terrarium.name_tag] run kill @n[distance=..0.5,type=minecraft:text_display,tag=thorax.block.terrarium.name_tag]

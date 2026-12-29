@@ -7,55 +7,7 @@
     },
     {
       "type": "unjank:loot",
-      "loot": "thorax:item/terrarium/oak"
-    },
-    {
-      "type": "unjank:loot",
-      "loot": "thorax:item/terrarium/spruce"
-    },
-    {
-      "type": "unjank:loot",
-      "loot": "thorax:item/terrarium/birch"
-    },
-    {
-      "type": "unjank:loot",
-      "loot": "thorax:item/terrarium/jungle"
-    },
-    {
-      "type": "unjank:loot",
-      "loot": "thorax:item/terrarium/acacia"
-    },
-    {
-      "type": "unjank:loot",
-      "loot": "thorax:item/terrarium/dark_oak"
-    },
-    {
-      "type": "unjank:loot",
-      "loot": "thorax:item/terrarium/mangrove"
-    },
-    {
-      "type": "unjank:loot",
-      "loot": "thorax:item/terrarium/cherry"
-    },
-    {
-      "type": "unjank:loot",
-      "loot": "thorax:item/terrarium/pale_oak"
-    },
-    {
-      "type": "unjank:loot",
-      "loot": "thorax:item/terrarium/poplar"
-    },
-    {
-      "type": "unjank:loot",
-      "loot": "thorax:item/terrarium/bamboo"
-    },
-    {
-      "type": "unjank:loot",
-      "loot": "thorax:item/terrarium/crimson"
-    },
-    {
-      "type": "unjank:loot",
-      "loot": "thorax:item/terrarium/warped"
+      "loot": "thorax:item/terrarium"
     },
     {
       "type": "unjank:loot",
@@ -76,10 +28,6 @@
     {
       "type": "unjank:loot",
       "loot": "thorax:item/fragrant_pollen"
-    },
-    {
-      "type": "unjank:loot",
-      "loot": "thorax:item/bubble_wand"
     },
     {
       "type": "unjank:loot",

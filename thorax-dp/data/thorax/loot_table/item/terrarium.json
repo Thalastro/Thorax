@@ -16,26 +16,17 @@
             "minecraft:item_model": "thorax:terrarium",
             "minecraft:rarity": "common",
             "minecraft:item_name": {
-              "translate": "block.thorax.birch_terrarium",
-              "fallback": "Birch Terrarium"
+              "translate": "block.thorax.terrarium",
+              "fallback": "Oak Terrarium"
             },
-            "minecraft:lore": [
-              {
-                "translate": "block.thorax.terrarium.description",
-                "color": "gray",
-                "italic": false
-              }
-          ],
             "minecraft:custom_data": {
               "thorax": {
                 "id": "terrarium",
                 "custom_block": true,
                 "terrarium": {
-                  "wood": "birch",
                   "glass": "glass",
-                  "bug": "none",
                   "decor": "none",
-                  "loot_table": "thorax:item/terrarium/birch"
+                  "loot_table": "thorax:item/terrarium"
                 }
               },
               "smithed": {
@@ -47,9 +38,7 @@
             },
             "minecraft:custom_model_data": {
               "strings": [
-                "birch",
                 "glass",
-                "none",
                 "none"
               ]
             }

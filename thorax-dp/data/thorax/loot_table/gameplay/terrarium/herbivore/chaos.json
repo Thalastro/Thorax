@@ -5,7 +5,13 @@
             "entries": [
                 {
                     "type": "minecraft:item",
-                    "name": "minecraft:string"
+                    "name": "bone_meal",
+                    "weight": 70
+                },
+                {
+                    "type": "minecraft:loot_table",
+                    "value": "thorax:item/bubble_gum",
+                    "weight": 30
                 }
             ]
         }

@@ -1,7 +1,7 @@
 {
     "ui.thorax.title": "Thorax",
     "ui.thorax.version": "V1.1.0",
-    "ui.thorax.update": "\"Virtue & Sin\"",
+    "ui.thorax.update": "\"Virtuous Feast\"",
 
     "ui.thorax.menu": "Menu",
     "ui.thorax.description": "Explore a world brimming with insects!",
@@ -59,19 +59,7 @@
     
     "subtitles.thorax.bubble_gum.eat": "Bubble Gum chewing",
     
-    "block.thorax.oak_terrarium": "Oak Terrarium",
-    "block.thorax.birch_terrarium": "Birch Terrarium",
-    "block.thorax.spruce_terrarium": "Spruce Terrarium",
-    "block.thorax.jungle_terrarium": "Jungle Terrarium",
-    "block.thorax.acacia_terrarium": "Acacia Terrarium",
-    "block.thorax.dark_oak_terrarium": "Dark Oak Terrarium",
-    "block.thorax.mangrove_terrarium": "Mangrove Terrarium",
-    "block.thorax.poplar_terrarium": "Poplar Terrarium",
-    "block.thorax.bamboo_terrarium": "Bamboo Terrarium",
-    "block.thorax.cherry_terrarium": "Cherry Terrarium",
-    "block.thorax.pale_oak_terrarium": "Pale Oak Terrarium",
-    "block.thorax.crimson_terrarium": "Crimson Terrarium",
-    "block.thorax.warped_terrarium": "Warped Terrarium",
+    "block.thorax.terrarium": "Terrarium",
     "block.thorax.terrarium.description": "Display and feed insects",
     "subtitles.thorax.terrarium.insert_bug": "Bug placed",
     "subtitles.thorax.terrarium.remove_bug": "Bug removed",

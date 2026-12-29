@@ -19,6 +19,7 @@ execute if items entity @s weapon.mainhand #thorax:terrarium/decor/pink_petals[!
 execute if items entity @s weapon.mainhand #thorax:terrarium/decor/cobweb[!minecraft:custom_data~{smithed:{ignore:{functionality:1b}}}] run scoreboard players set #thorax.decor thorax.dummy 11
 
 # Diet Check
-execute if items entity @s weapon.mainhand #thorax:terrarium/herbivore[!minecraft:custom_data~{smithed:{ignore:{functionality:1b}}}] run return run scoreboard players set #thorax.diet thorax.dummy 1
+execute if items entity @s weapon.mainhand #thorax:terrarium/diet/herbivore[!minecraft:custom_data~{smithed:{ignore:{functionality:1b}}}] run return run scoreboard players set #thorax.diet thorax.dummy 1
 execute if data storage thorax:temp root.item.components."minecraft:custom_data".thorax.bug run return run scoreboard players set #thorax.diet thorax.dummy 2
-execute if items entity @s weapon.mainhand #thorax:terrarium/pollinator[!minecraft:custom_data~{smithed:{ignore:{functionality:1b}}}] run return run scoreboard players set #thorax.diet thorax.dummy 3
+execute if items entity @s weapon.mainhand #thorax:terrarium/diet/pollinator[!minecraft:custom_data~{smithed:{ignore:{functionality:1b}}}] run return run scoreboard players set #thorax.diet thorax.dummy 3
+execute if items entity @s weapon.mainhand #thorax:terrarium/diet/detritivore[!minecraft:custom_data~{smithed:{ignore:{functionality:1b}}}] run return run scoreboard players set #thorax.diet thorax.dummy 4

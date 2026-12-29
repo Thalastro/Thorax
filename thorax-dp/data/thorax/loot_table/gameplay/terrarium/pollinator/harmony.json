@@ -6,14 +6,12 @@
                 {
                     "type": "minecraft:loot_table",
                     "value": "thorax:item/pollen",
-                    "modifier": {
-                        "type": "minecraft:set_count",
-                        "count": {
-                            "type": "uniform",
-                            "min": 1,
-                            "max": 2
-                        }
-                    }
+                    "weight": 70
+                },
+                {
+                    "type": "minecraft:loot_table",
+                    "value": "thorax:item/fragrant_pollen",
+                    "weight": 30
                 }
             ]
         }
