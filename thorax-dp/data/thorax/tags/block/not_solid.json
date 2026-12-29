@@ -63,6 +63,7 @@
     "minecraft:weeping_vines",
     "minecraft:cave_vines",
     "minecraft:cave_vines_plant",
-    "minecraft:fire"
+    "minecraft:fire",
+    "#thorax:water"
   ]
 }
